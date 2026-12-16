@@ -1,0 +1,823 @@
+[18-Apr-2025 06:32:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[18-Apr-2025 06:36:03 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[18-Apr-2025 06:36:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[18-Apr-2025 06:39:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[18-Apr-2025 06:47:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[25-Apr-2025 14:45:42 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[25-Apr-2025 14:46:03 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[25-Apr-2025 14:47:14 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[25-Apr-2025 14:47:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[25-Apr-2025 14:48:21 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[25-Apr-2025 14:51:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[25-Apr-2025 14:52:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[25-Apr-2025 14:53:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[25-Apr-2025 14:53:20 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[25-Apr-2025 14:53:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[25-Apr-2025 14:54:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[25-Apr-2025 15:55:24 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[25-Apr-2025 15:55:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[25-Apr-2025 15:56:21 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[25-Apr-2025 15:56:57 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[25-Apr-2025 15:57:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[25-Apr-2025 15:57:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[28-Apr-2025 13:02:13 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[29-Apr-2025 08:21:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[29-Apr-2025 08:22:36 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[29-Apr-2025 08:44:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[29-Apr-2025 08:46:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[29-Apr-2025 08:49:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[29-Apr-2025 08:49:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[29-Apr-2025 08:50:43 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[29-Apr-2025 10:14:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[30-Apr-2025 08:02:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[30-Apr-2025 08:04:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[02-May-2025 07:06:41 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[03-May-2025 11:32:42 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[03-May-2025 11:33:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[03-May-2025 11:34:14 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[05-May-2025 09:12:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[05-May-2025 12:17:53 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[06-May-2025 06:31:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[10-May-2025 10:03:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[10-May-2025 10:36:13 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[10-May-2025 10:36:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[10-May-2025 10:37:43 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[10-May-2025 10:49:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[10-May-2025 10:50:00 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[13-May-2025 07:46:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[13-May-2025 07:47:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[13-May-2025 07:47:49 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[17-May-2025 09:31:19 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[19-May-2025 08:13:43 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[19-May-2025 08:31:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[22-May-2025 04:58:18 UTC] PHP Warning:  include(../notifs/notifs.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/process_payment.php on line 470
+[22-May-2025 04:58:18 UTC] PHP Warning:  include(../notifs/notifs.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/process_payment.php on line 470
+[22-May-2025 04:58:18 UTC] PHP Warning:  include(): Failed opening '../notifs/notifs.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/process_payment.php on line 470
+[22-May-2025 04:58:18 UTC] PHP Fatal error:  Uncaught Error: Call to a member function send() on null in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/process_payment.php:485
+Stack trace:
+#0 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/process_payment.php on line 485
+[22-May-2025 05:01:05 UTC] PHP Warning:  include(../notifs/notifs.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/process_payment.php on line 470
+[22-May-2025 05:01:05 UTC] PHP Warning:  include(../notifs/notifs.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/process_payment.php on line 470
+[22-May-2025 05:01:05 UTC] PHP Warning:  include(): Failed opening '../notifs/notifs.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/process_payment.php on line 470
+[22-May-2025 05:01:05 UTC] PHP Fatal error:  Uncaught Error: Call to a member function send() on null in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/process_payment.php:485
+Stack trace:
+#0 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/process_payment.php on line 485
+[26-May-2025 08:11:01 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[26-May-2025 08:36:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[26-May-2025 08:38:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[26-May-2025 08:38:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[26-May-2025 08:51:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[26-May-2025 08:54:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[26-May-2025 08:56:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[26-May-2025 09:07:17 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[26-May-2025 09:08:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[26-May-2025 09:17:17 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/top_bar.php on line 21
+[26-May-2025 09:17:17 UTC] PHP Warning:  mysqli_error() expects parameter 1 to be mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/top_bar.php on line 21
+[26-May-2025 09:17:20 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/top_bar.php on line 21
+[26-May-2025 09:17:20 UTC] PHP Warning:  mysqli_error() expects parameter 1 to be mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/top_bar.php on line 21
+[26-May-2025 09:17:23 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/top_bar.php on line 21
+[26-May-2025 09:17:23 UTC] PHP Warning:  mysqli_error() expects parameter 1 to be mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/top_bar.php on line 21
+[26-May-2025 09:20:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[26-May-2025 09:33:00 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[30-May-2025 08:47:26 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[03-Jun-2025 11:05:39 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[04-Jun-2025 07:49:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[04-Jun-2025 08:51:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[05-Jun-2025 13:08:18 UTC] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/ajax_loan.php on line 21
+[05-Jun-2025 13:08:18 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[05-Jun-2025 13:08:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[05-Jun-2025 13:10:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[05-Jun-2025 13:11:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[05-Jun-2025 13:11:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[09-Jun-2025 08:57:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[09-Jun-2025 08:57:36 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[09-Jun-2025 08:58:53 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[09-Jun-2025 09:04:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[17-Jun-2025 06:37:16 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[19-Jun-2025 06:59:24 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[20-Jun-2025 07:49:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[26-Jun-2025 09:09:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[26-Jun-2025 09:09:21 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[26-Jun-2025 09:09:36 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[26-Jun-2025 09:09:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[26-Jun-2025 09:10:18 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[26-Jun-2025 09:19:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[02-Jul-2025 09:27:19 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[02-Jul-2025 09:27:36 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[02-Jul-2025 09:28:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[02-Jul-2025 09:44:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[03-Jul-2025 13:54:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[03-Jul-2025 14:02:26 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[08-Jul-2025 09:10:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[08-Jul-2025 09:11:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[08-Jul-2025 09:11:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[08-Jul-2025 09:13:39 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[08-Jul-2025 09:13:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[09-Jul-2025 08:34:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[09-Jul-2025 08:35:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[11-Jul-2025 09:02:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[14-Jul-2025 07:31:42 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[17-Jul-2025 12:15:38 UTC] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/ajax_loan.php on line 21
+[22-Jul-2025 11:38:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[23-Jul-2025 12:35:17 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[23-Jul-2025 13:06:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[28-Jul-2025 07:05:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[28-Jul-2025 07:09:52 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[28-Jul-2025 09:19:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[29-Jul-2025 09:06:11 UTC] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/ajax_loan.php on line 21
+[02-Aug-2025 13:12:49 Africa/Nairobi] PHP Fatal error:  Uncaught GuzzleHttp\Exception\ServerException: Server error: `POST https://api.africastalking.com/version1/messaging` resulted in a `503 Service Unavailable` response:
+The server was not able to produce a timely response to your request.
+Please try again in a short while!
+ in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php:111
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Middleware.php(72): GuzzleHttp\Exception\RequestException::create(Object(GuzzleHttp\Psr7\Request), Object(GuzzleHttp\Psr7\Response), NULL, Array, NULL)
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(209): GuzzleHttp\Middleware::GuzzleHttp\{closure}(Object(GuzzleHttp\Psr7\Response))
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(158): GuzzleHttp\Promise\Promise::callHandler(1, Object(GuzzleHttp\Psr7\Response), NULL)
+#3 /home/xygbfpsg/grazuri.uzuriapps.xyz/noti in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php on line 111
+[06-Aug-2025 11:59:18 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[06-Aug-2025 11:59:41 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[06-Aug-2025 12:00:00 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[06-Aug-2025 12:00:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[06-Aug-2025 12:00:21 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[18-Aug-2025 09:25:01 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[18-Aug-2025 09:26:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1819
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1819
+[20-Aug-2025 09:52:40 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/top_bar.php on line 21
+[20-Aug-2025 09:52:40 UTC] PHP Warning:  mysqli_error() expects parameter 1 to be mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/top_bar.php on line 21
+[20-Aug-2025 09:52:42 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/top_bar.php on line 21
+[20-Aug-2025 09:52:42 UTC] PHP Warning:  mysqli_error() expects parameter 1 to be mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/top_bar.php on line 21
+[20-Aug-2025 09:52:51 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/top_bar.php on line 21
+[20-Aug-2025 09:52:51 UTC] PHP Warning:  mysqli_error() expects parameter 1 to be mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/top_bar.php on line 21
+[20-Aug-2025 09:53:17 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/top_bar.php on line 21
+[20-Aug-2025 09:53:17 UTC] PHP Warning:  mysqli_error() expects parameter 1 to be mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/top_bar.php on line 21
+[20-Aug-2025 09:53:39 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/top_bar.php on line 21
+[20-Aug-2025 09:53:39 UTC] PHP Warning:  mysqli_error() expects parameter 1 to be mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/top_bar.php on line 21
+[20-Aug-2025 10:57:45 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1764
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1764
+[26-Aug-2025 11:31:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1764
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1764
+[27-Aug-2025 09:46:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1764
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1764
+[27-Aug-2025 09:56:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1764
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1764
+[28-Aug-2025 07:52:32 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1764
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1764
+[29-Aug-2025 08:33:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1764
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1764
+[06-Sep-2025 06:32:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1764
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1764
+[09-Sep-2025 06:38:42 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1764
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1764
+[09-Sep-2025 13:42:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1764
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1764
+[11-Sep-2025 08:08:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1764
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1764
+[11-Sep-2025 10:35:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1764
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1764
+[24-Sep-2025 07:15:13 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1764
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1764
+[24-Sep-2025 09:09:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1764
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1764
+[26-Sep-2025 10:59:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1764
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1764
+[17-Oct-2025 11:31:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1764
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1764
+[12-Nov-2025 11:06:24 UTC] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/ajax_loan.php on line 21
+[12-Nov-2025 13:26:14 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1764
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1764
+[28-Nov-2025 11:40:30 Africa/Nairobi] PHP Fatal error:  Uncaught GuzzleHttp\Exception\ClientException: Client error: `POST https://api.africastalking.com/version1/messaging` resulted in a `401 Unauthorized` response:
+The supplied authentication is invalid
+ in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php:111
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Middleware.php(72): GuzzleHttp\Exception\RequestException::create(Object(GuzzleHttp\Psr7\Request), Object(GuzzleHttp\Psr7\Response), NULL, Array, NULL)
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(209): GuzzleHttp\Middleware::GuzzleHttp\{closure}(Object(GuzzleHttp\Psr7\Response))
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(158): GuzzleHttp\Promise\Promise::callHandler(1, Object(GuzzleHttp\Psr7\Response), NULL)
+#3 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/TaskQueue.php(52): GuzzleHttp\Promise\Pr in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php on line 111
+[28-Nov-2025 16:36:14 Africa/Nairobi] PHP Fatal error:  Uncaught GuzzleHttp\Exception\ClientException: Client error: `POST https://api.africastalking.com/version1/messaging` resulted in a `401 Unauthorized` response:
+The supplied authentication is invalid
+ in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php:111
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Middleware.php(72): GuzzleHttp\Exception\RequestException::create(Object(GuzzleHttp\Psr7\Request), Object(GuzzleHttp\Psr7\Response), NULL, Array, NULL)
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(209): GuzzleHttp\Middleware::GuzzleHttp\{closure}(Object(GuzzleHttp\Psr7\Response))
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(158): GuzzleHttp\Promise\Promise::callHandler(1, Object(GuzzleHttp\Psr7\Response), NULL)
+#3 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/TaskQueue.php(52): GuzzleHttp\Promise\Pr in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php on line 111
+[01-Dec-2025 10:17:29 Africa/Nairobi] PHP Fatal error:  Uncaught GuzzleHttp\Exception\ClientException: Client error: `POST https://api.africastalking.com/version1/messaging` resulted in a `401 Unauthorized` response:
+The supplied authentication is invalid
+ in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php:111
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Middleware.php(72): GuzzleHttp\Exception\RequestException::create(Object(GuzzleHttp\Psr7\Request), Object(GuzzleHttp\Psr7\Response), NULL, Array, NULL)
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(209): GuzzleHttp\Middleware::GuzzleHttp\{closure}(Object(GuzzleHttp\Psr7\Response))
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(158): GuzzleHttp\Promise\Promise::callHandler(1, Object(GuzzleHttp\Psr7\Response), NULL)
+#3 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/TaskQueue.php(52): GuzzleHttp\Promise\Pr in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php on line 111
+[26-Jan-2026 07:10:34 UTC] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/ajax_loan.php on line 21
+[02-Feb-2026 08:30:19 UTC] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/ajax_loan.php on line 21
+[02-Feb-2026 08:33:58 UTC] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/ajax_loan.php on line 21
+[02-Feb-2026 12:04:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1764
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1764
+[02-Feb-2026 12:06:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1764
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1764
+[02-Feb-2026 12:19:45 UTC] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/ajax_loan.php on line 21
+[02-Feb-2026 12:26:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1764
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1764
+[02-Feb-2026 12:32:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1764
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1764
+[02-Feb-2026 12:32:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1764
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1764
+[02-Feb-2026 12:37:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1764
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1764
+[02-Feb-2026 13:09:48 UTC] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/ajax_loan.php on line 21
+[09-Feb-2026 09:12:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1764
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1764
+[10-Feb-2026 08:17:04 UTC] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/ajax_loan.php on line 21
+[11-Feb-2026 08:28:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1764
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1764
+[11-Feb-2026 08:43:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1764
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1764
+[16-Feb-2026 06:52:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1764
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1764
+[18-Feb-2026 10:23:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1764
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1764
+[18-Feb-2026 11:27:43 UTC] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/ajax_loan.php on line 21
+[19-Feb-2026 09:37:23 UTC] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/ajax_loan.php on line 21
+[20-Feb-2026 14:24:23 UTC] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/ajax_loan.php on line 21
+[26-Feb-2026 12:24:05 UTC] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/ajax_loan.php on line 21
+[04-Mar-2026 11:50:42 UTC] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/ajax_loan.php on line 21
+[12-Mar-2026 08:44:27 UTC] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/ajax_loan.php on line 21
+[13-Mar-2026 07:26:13 UTC] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/ajax_loan.php on line 21
+[19-Mar-2026 08:00:31 UTC] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/ajax_loan.php on line 21
+[27-Mar-2026 13:23:36 UTC] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/ajax_loan.php on line 21
+[07-Apr-2026 07:35:10 UTC] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/ajax_loan.php on line 21
+[14-Apr-2026 10:14:02 UTC] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/ajax_loan.php on line 21
+[22-May-2026 11:46:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1731
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1731
+[22-May-2026 11:47:14 UTC] PHP Notice:  Undefined index: affordability in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/applynewloan_data.php on line 280
+[22-May-2026 11:47:14 UTC] PHP Notice:  Undefined variable: basic_pay in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/applynewloan_data.php on line 380
+[22-May-2026 11:47:14 UTC] PHP Notice:  Undefined variable: instalment in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/applynewloan_data.php on line 510
+[22-May-2026 11:47:14 UTC] PHP Notice:  Undefined index: affordability in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/applynewloan_data.php on line 531
+[22-May-2026 11:47:22 UTC] PHP Notice:  Undefined index: affordability in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/applynewloan_data.php on line 280
+[22-May-2026 11:47:22 UTC] PHP Notice:  Undefined variable: instalment in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/applynewloan_data.php on line 510
+[22-May-2026 11:47:22 UTC] PHP Notice:  Undefined index: affordability in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/applynewloan_data.php on line 531
+[22-May-2026 11:54:18 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function dateDifference() in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1731
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1731
+[23-May-2026 06:12:20 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Incorrect TIMESTAMP value: '' in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowersloanpendingRVW_loans.php:1705
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowersloanpendingRVW_loans.php(1705): mysqli_query(Object(mysqli), 'SELECT balance ...')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloanpendingRVW.php(22): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowersloanpendingRVW_loans.php on line 1705
+[29-May-2026 09:26:12 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/header.php(12): include('/home/xygbfpsg/...')
+#3 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/listpayment.php(1): include('/home/xygbfpsg/...')
+#4 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[29-May-2026 13:54:36 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/header.php(12): include('/home/xygbfpsg/...')
+#3 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/listpayment.php(1): include('/home/xygbfpsg/...')
+#4 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10

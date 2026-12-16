@@ -1,0 +1,2 @@
+# Protect cache directory
+Deny from all

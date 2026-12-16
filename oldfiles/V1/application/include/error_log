@@ -1,0 +1,150 @@
+[05-Dec-2024 10:12:12 UTC] PHP Warning:  include(../config/session.php): Failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[05-Dec-2024 10:12:12 UTC] PHP Warning:  include(../config/session.php): Failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[05-Dec-2024 10:12:12 UTC] PHP Warning:  include(): Failed opening '../config/session.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[05-Dec-2024 10:12:12 UTC] PHP Warning:  Undefined array key "BusinessShortCode" in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 54
+[05-Dec-2024 10:12:12 UTC] PHP Warning:  Undefined array key "InvoiceNumber" in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 55
+[05-Dec-2024 10:12:12 UTC] PHP Warning:  Undefined array key "PaymentMethod" in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 56
+[05-Dec-2024 10:12:12 UTC] PHP Warning:  Undefined array key "TransID" in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 57
+[05-Dec-2024 10:12:12 UTC] PHP Warning:  Undefined array key "ThirdPartyTransID" in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 58
+[05-Dec-2024 10:12:12 UTC] PHP Warning:  Undefined array key "FullName" in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 59
+[05-Dec-2024 10:12:12 UTC] PHP Warning:  Undefined array key "FirstName" in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 60
+[05-Dec-2024 10:12:12 UTC] PHP Warning:  Undefined array key "MiddleName" in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 61
+[05-Dec-2024 10:12:12 UTC] PHP Warning:  Undefined array key "LastName" in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 62
+[05-Dec-2024 10:12:12 UTC] PHP Warning:  Undefined array key "TransactionType" in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 63
+[05-Dec-2024 10:12:12 UTC] PHP Warning:  Undefined array key "MSISDN" in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 64
+[05-Dec-2024 10:12:12 UTC] PHP Warning:  Undefined array key "OrgAccountBalance" in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 65
+[05-Dec-2024 10:12:12 UTC] PHP Warning:  Undefined array key "TransAmount" in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 66
+[05-Dec-2024 10:12:12 UTC] PHP Warning:  Undefined array key "TransTime" in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 67
+[05-Dec-2024 10:12:12 UTC] PHP Warning:  Undefined array key "BillRefNumber" in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 68
+[05-Dec-2024 10:12:12 UTC] PHP Warning:  Undefined variable $link in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 75
+[05-Dec-2024 10:12:12 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php:81
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php(81): mysqli_query(NULL, 'SELECT\r\n\t\t\t\t\t\t\t...')
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 81
+[05-Dec-2024 10:14:28 UTC] PHP Warning:  include(../config/session.php): Failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[05-Dec-2024 10:14:28 UTC] PHP Warning:  include(../config/session.php): Failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[05-Dec-2024 10:14:28 UTC] PHP Warning:  include(): Failed opening '../config/session.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[05-Dec-2024 10:14:28 UTC] PHP Warning:  Undefined array key "BusinessShortCode" in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 54
+[05-Dec-2024 10:14:28 UTC] PHP Warning:  Undefined array key "InvoiceNumber" in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 55
+[05-Dec-2024 10:14:28 UTC] PHP Warning:  Undefined array key "PaymentMethod" in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 56
+[05-Dec-2024 10:14:28 UTC] PHP Warning:  Undefined array key "TransID" in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 57
+[05-Dec-2024 10:14:28 UTC] PHP Warning:  Undefined array key "ThirdPartyTransID" in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 58
+[05-Dec-2024 10:14:28 UTC] PHP Warning:  Undefined array key "FullName" in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 59
+[05-Dec-2024 10:14:28 UTC] PHP Warning:  Undefined array key "FirstName" in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 60
+[05-Dec-2024 10:14:28 UTC] PHP Warning:  Undefined array key "MiddleName" in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 61
+[05-Dec-2024 10:14:28 UTC] PHP Warning:  Undefined array key "LastName" in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 62
+[05-Dec-2024 10:14:28 UTC] PHP Warning:  Undefined array key "TransactionType" in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 63
+[05-Dec-2024 10:14:28 UTC] PHP Warning:  Undefined array key "MSISDN" in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 64
+[05-Dec-2024 10:14:28 UTC] PHP Warning:  Undefined array key "OrgAccountBalance" in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 65
+[05-Dec-2024 10:14:28 UTC] PHP Warning:  Undefined array key "TransAmount" in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 66
+[05-Dec-2024 10:14:28 UTC] PHP Warning:  Undefined array key "TransTime" in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 67
+[05-Dec-2024 10:14:28 UTC] PHP Warning:  Undefined array key "BillRefNumber" in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 68
+[05-Dec-2024 10:14:28 UTC] PHP Warning:  Undefined variable $link in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 75
+[05-Dec-2024 10:14:28 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php:81
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php(81): mysqli_query(NULL, 'SELECT\r\n\t\t\t\t\t\t\t...')
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 81
+[05-Dec-2024 10:19:00 UTC] PHP Warning:  include(../config/session.php): Failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[05-Dec-2024 10:19:00 UTC] PHP Warning:  include(../config/session.php): Failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[05-Dec-2024 10:19:00 UTC] PHP Warning:  include(): Failed opening '../config/session.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[05-Dec-2024 10:19:00 UTC] PHP Warning:  Undefined array key "MerchantCode" in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 53
+[05-Dec-2024 10:19:00 UTC] PHP Warning:  Undefined array key "BusinessShortCode" in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 54
+[05-Dec-2024 10:19:00 UTC] PHP Warning:  Undefined array key "InvoiceNumber" in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 55
+[05-Dec-2024 10:19:00 UTC] PHP Warning:  Undefined array key "PaymentMethod" in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 56
+[05-Dec-2024 10:19:00 UTC] PHP Warning:  Undefined array key "TransID" in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 57
+[05-Dec-2024 10:19:00 UTC] PHP Warning:  Undefined array key "FullName" in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 59
+[05-Dec-2024 10:19:00 UTC] PHP Warning:  Undefined array key "FirstName" in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 60
+[05-Dec-2024 10:19:00 UTC] PHP Warning:  Undefined array key "MiddleName" in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 61
+[05-Dec-2024 10:19:00 UTC] PHP Warning:  Undefined array key "LastName" in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 62
+[05-Dec-2024 10:19:00 UTC] PHP Warning:  Undefined array key "TransactionType" in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 63
+[05-Dec-2024 10:19:00 UTC] PHP Warning:  Undefined array key "MSISDN" in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 64
+[05-Dec-2024 10:19:00 UTC] PHP Warning:  Undefined array key "OrgAccountBalance" in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 65
+[05-Dec-2024 10:19:00 UTC] PHP Warning:  Undefined array key "TransTime" in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 67
+[05-Dec-2024 10:19:00 UTC] PHP Warning:  Undefined variable $link in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 75
+[05-Dec-2024 10:19:00 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php:81
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php(81): mysqli_query(NULL, 'SELECT\r\n\t\t\t\t\t\t\t...')
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 81
+[09-Dec-2024 09:51:42 UTC] PHP Warning:  include(../config/session.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 09:51:42 UTC] PHP Warning:  include(../config/session.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 09:51:42 UTC] PHP Warning:  include(): Failed opening '../config/session.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 09:51:42 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 81
+[09-Dec-2024 09:51:42 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 82
+[09-Dec-2024 09:51:42 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 93
+[09-Dec-2024 09:51:42 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 94
+[09-Dec-2024 09:54:44 UTC] PHP Warning:  include(../config/session.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 09:54:44 UTC] PHP Warning:  include(../config/session.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 09:54:44 UTC] PHP Warning:  include(): Failed opening '../config/session.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 09:54:44 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 81
+[09-Dec-2024 09:54:44 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 82
+[09-Dec-2024 09:54:44 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 93
+[09-Dec-2024 09:54:44 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 94
+[09-Dec-2024 10:10:49 UTC] PHP Warning:  include(../config/session.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 10:10:49 UTC] PHP Warning:  include(../config/session.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 10:10:49 UTC] PHP Warning:  include(): Failed opening '../config/session.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 10:10:49 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 81
+[09-Dec-2024 10:10:49 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 82
+[09-Dec-2024 10:10:49 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 93
+[09-Dec-2024 10:10:49 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 94
+[09-Dec-2024 11:08:45 UTC] PHP Warning:  include(../config/session.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 11:08:45 UTC] PHP Warning:  include(../config/session.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 11:08:45 UTC] PHP Warning:  include(): Failed opening '../config/session.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 11:08:45 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 23
+[09-Dec-2024 11:08:45 UTC] PHP Warning:  mysqli_error() expects parameter 1 to be mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 23
+[09-Dec-2024 11:11:49 UTC] PHP Warning:  include(../config/session.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 11:11:49 UTC] PHP Warning:  include(../config/session.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 11:11:49 UTC] PHP Warning:  include(): Failed opening '../config/session.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 11:11:49 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 23
+[09-Dec-2024 11:13:38 UTC] PHP Warning:  include(../config/session.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 11:13:38 UTC] PHP Warning:  include(../config/session.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 11:13:38 UTC] PHP Warning:  include(): Failed opening '../config/session.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 11:13:38 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 23
+[09-Dec-2024 11:16:04 UTC] PHP Warning:  include(../config/session.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 11:16:04 UTC] PHP Warning:  include(../config/session.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 11:16:04 UTC] PHP Warning:  include(): Failed opening '../config/session.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 11:16:04 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 23
+[09-Dec-2024 11:17:45 UTC] PHP Warning:  include(../config/session.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 11:17:45 UTC] PHP Warning:  include(../config/session.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 11:17:45 UTC] PHP Warning:  include(): Failed opening '../config/session.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 11:17:45 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 23
+[09-Dec-2024 11:18:01 UTC] PHP Warning:  include(../config/session.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 11:18:01 UTC] PHP Warning:  include(../config/session.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 11:18:01 UTC] PHP Warning:  include(): Failed opening '../config/session.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 11:18:01 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 23
+[09-Dec-2024 11:24:23 UTC] PHP Warning:  include(../config/session.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 11:24:23 UTC] PHP Warning:  include(../config/session.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 11:24:23 UTC] PHP Warning:  include(): Failed opening '../config/session.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 11:24:23 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 22
+[09-Dec-2024 11:31:20 UTC] PHP Warning:  include(../config/session.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 11:31:20 UTC] PHP Warning:  include(../config/session.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 11:31:20 UTC] PHP Warning:  include(): Failed opening '../config/session.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 11:31:20 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 22
+[09-Dec-2024 11:31:20 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 23
+[09-Dec-2024 11:31:20 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 27
+[09-Dec-2024 11:37:20 UTC] PHP Warning:  include(../config/session.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 11:37:20 UTC] PHP Warning:  include(../config/session.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 11:37:20 UTC] PHP Warning:  include(): Failed opening '../config/session.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 11:37:20 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 22
+[09-Dec-2024 11:37:20 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 23
+[09-Dec-2024 11:37:20 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 27
+[09-Dec-2024 11:39:37 UTC] PHP Warning:  include(../config/session.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 11:39:37 UTC] PHP Warning:  include(../config/session.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 11:39:37 UTC] PHP Warning:  include(): Failed opening '../config/session.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 11:39:37 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 22
+[09-Dec-2024 11:39:37 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 23
+[09-Dec-2024 11:39:37 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 27
+[09-Dec-2024 11:40:12 UTC] PHP Warning:  include(../config/session.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 11:40:12 UTC] PHP Warning:  include(../config/session.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 11:40:12 UTC] PHP Warning:  include(): Failed opening '../config/session.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 11:40:12 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 22
+[09-Dec-2024 11:40:12 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 23
+[09-Dec-2024 11:40:12 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 27
+[09-Dec-2024 11:40:14 UTC] PHP Warning:  include(../config/session.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 11:40:14 UTC] PHP Warning:  include(../config/session.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 11:40:14 UTC] PHP Warning:  include(): Failed opening '../config/session.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 1
+[09-Dec-2024 11:40:14 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 22
+[09-Dec-2024 11:40:14 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 23
+[09-Dec-2024 11:40:14 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/sasapaystkpushprocessor.php on line 27

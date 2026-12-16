@@ -1,0 +1,17 @@
+
+[11-Dec-2024 09:28:10 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[16-Dec-2024 09:58:52 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[16-Dec-2024 10:48:35 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[16-Dec-2024 11:09:21 UTC] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php on line 84
+[16-Dec-2024 11:09:22 UTC] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php on line 91
+[16-Dec-2024 11:13:03 UTC] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php on line 84
+[16-Dec-2024 11:16:40 UTC] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php on line 84
+[16-Dec-2024 12:26:38 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[18-Dec-2024 10:05:29 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[18-Dec-2024 11:03:05 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php on line 130
+[18-Dec-2024 11:03:05 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php on line 131
+[18-Dec-2024 11:03:54 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[18-Dec-2024 11:04:17 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[18-Dec-2024 11:17:59 UTC] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php on line 84
+[18-Dec-2024 11:17:59 UTC] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php on line 91
+[18-Dec-2024 11:26:18 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40

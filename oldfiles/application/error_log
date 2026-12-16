@@ -1,0 +1,1 @@
+[16-Dec-2024 11:04:02 UTC] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/process_payment.php on line 73

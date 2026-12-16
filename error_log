@@ -1,0 +1,1609 @@
+
+[25-Nov-2025 06:23:21 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[25-Nov-2025 10:08:56 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[25-Nov-2025 10:53:38 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[25-Nov-2025 12:39:51 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[25-Nov-2025 12:42:33 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[25-Nov-2025 13:18:35 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[25-Nov-2025 14:46:28 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[26-Nov-2025 06:58:31 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[26-Nov-2025 12:13:34 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[26-Nov-2025 20:33:53 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[27-Nov-2025 07:25:14 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[27-Nov-2025 11:49:40 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[27-Nov-2025 16:18:49 Africa/Nairobi] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php on line 93
+[27-Nov-2025 16:18:49 Africa/Nairobi] PHP Fatal error:  Uncaught GuzzleHttp\Exception\RequestException: cURL error 60: SSL certificate problem: unable to get local issuer certificate (see https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://api.africastalking.com/version1/messaging in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Handler/CurlFactory.php:276
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Handler/CurlFactory.php(205): GuzzleHttp\Handler\CurlFactory::createRejection(Object(GuzzleHttp\Handler\EasyHandle), Array)
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Handler/CurlFactory.php(157): GuzzleHttp\Handler\CurlFactory::finishError(Object(GuzzleHttp\Handler\CurlHandler), Object(GuzzleHttp\Handler\EasyHandle), Object(GuzzleHttp\Handler\CurlFactory))
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Handler/CurlHandler.php(47): GuzzleHttp\Handler\CurlFactory::finish(Object(GuzzleHttp\Handler\CurlHandler), Object(GuzzleHtt in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Handler/CurlFactory.php on line 276
+[27-Nov-2025 20:52:06 Africa/Nairobi] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php on line 93
+[27-Nov-2025 20:52:06 Africa/Nairobi] PHP Fatal error:  Uncaught GuzzleHttp\Exception\ClientException: Client error: `POST https://api.africastalking.com/version1/messaging` resulted in a `401 Unauthorized` response:
+The supplied authentication is invalid
+ in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php:111
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Middleware.php(72): GuzzleHttp\Exception\RequestException::create(Object(GuzzleHttp\Psr7\Request), Object(GuzzleHttp\Psr7\Response), NULL, Array, NULL)
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(209): GuzzleHttp\Middleware::GuzzleHttp\{closure}(Object(GuzzleHttp\Psr7\Response))
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(158): GuzzleHttp\Promise\Promise::callHandler(1, Object(GuzzleHttp\Psr7\Response), NULL)
+#3 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/TaskQueue.php(52): GuzzleHttp\Promise\Pr in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php on line 111
+[28-Nov-2025 03:11:31 UTC] PHP Warning:  mysqli_connect(): (08004/1040): Too many connections in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 2
+[28-Nov-2025 08:31:49 Africa/Nairobi] PHP Fatal error:  Uncaught GuzzleHttp\Exception\ClientException: Client error: `POST https://api.africastalking.com/version1/messaging` resulted in a `401 Unauthorized` response:
+The supplied authentication is invalid
+ in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php:111
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Middleware.php(72): GuzzleHttp\Exception\RequestException::create(Object(GuzzleHttp\Psr7\Request), Object(GuzzleHttp\Psr7\Response), NULL, Array, NULL)
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(209): GuzzleHttp\Middleware::GuzzleHttp\{closure}(Object(GuzzleHttp\Psr7\Response))
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(158): GuzzleHttp\Promise\Promise::callHandler(1, Object(GuzzleHttp\Psr7\Response), NULL)
+#3 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/TaskQueue.php(52): GuzzleHttp\Promise\Pr in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php on line 111
+[28-Nov-2025 07:04:25 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[28-Nov-2025 11:02:11 Africa/Nairobi] PHP Fatal error:  Uncaught GuzzleHttp\Exception\ClientException: Client error: `POST https://api.africastalking.com/version1/messaging` resulted in a `401 Unauthorized` response:
+The supplied authentication is invalid
+ in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php:111
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Middleware.php(72): GuzzleHttp\Exception\RequestException::create(Object(GuzzleHttp\Psr7\Request), Object(GuzzleHttp\Psr7\Response), NULL, Array, NULL)
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(209): GuzzleHttp\Middleware::GuzzleHttp\{closure}(Object(GuzzleHttp\Psr7\Response))
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(158): GuzzleHttp\Promise\Promise::callHandler(1, Object(GuzzleHttp\Psr7\Response), NULL)
+#3 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/TaskQueue.php(52): GuzzleHttp\Promise\Pr in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php on line 111
+[28-Nov-2025 08:38:43 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[28-Nov-2025 08:57:38 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[28-Nov-2025 15:21:18 Africa/Nairobi] PHP Fatal error:  Uncaught GuzzleHttp\Exception\ClientException: Client error: `POST https://api.africastalking.com/version1/messaging` resulted in a `401 Unauthorized` response:
+The supplied authentication is invalid
+ in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php:111
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Middleware.php(72): GuzzleHttp\Exception\RequestException::create(Object(GuzzleHttp\Psr7\Request), Object(GuzzleHttp\Psr7\Response), NULL, Array, NULL)
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(209): GuzzleHttp\Middleware::GuzzleHttp\{closure}(Object(GuzzleHttp\Psr7\Response))
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(158): GuzzleHttp\Promise\Promise::callHandler(1, Object(GuzzleHttp\Psr7\Response), NULL)
+#3 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/TaskQueue.php(52): GuzzleHttp\Promise\Pr in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php on line 111
+[28-Nov-2025 13:31:15 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[29-Nov-2025 08:14:16 Africa/Nairobi] PHP Fatal error:  Uncaught GuzzleHttp\Exception\ClientException: Client error: `POST https://api.africastalking.com/version1/messaging` resulted in a `401 Unauthorized` response:
+The supplied authentication is invalid
+ in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php:111
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Middleware.php(72): GuzzleHttp\Exception\RequestException::create(Object(GuzzleHttp\Psr7\Request), Object(GuzzleHttp\Psr7\Response), NULL, Array, NULL)
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(209): GuzzleHttp\Middleware::GuzzleHttp\{closure}(Object(GuzzleHttp\Psr7\Response))
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(158): GuzzleHttp\Promise\Promise::callHandler(1, Object(GuzzleHttp\Psr7\Response), NULL)
+#3 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/TaskQueue.php(52): GuzzleHttp\Promise\Pr in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php on line 111
+[29-Nov-2025 06:12:16 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[29-Nov-2025 06:13:57 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[29-Nov-2025 09:56:49 Africa/Nairobi] PHP Fatal error:  Uncaught GuzzleHttp\Exception\ClientException: Client error: `POST https://api.africastalking.com/version1/messaging` resulted in a `401 Unauthorized` response:
+The supplied authentication is invalid
+ in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php:111
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Middleware.php(72): GuzzleHttp\Exception\RequestException::create(Object(GuzzleHttp\Psr7\Request), Object(GuzzleHttp\Psr7\Response), NULL, Array, NULL)
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(209): GuzzleHttp\Middleware::GuzzleHttp\{closure}(Object(GuzzleHttp\Psr7\Response))
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(158): GuzzleHttp\Promise\Promise::callHandler(1, Object(GuzzleHttp\Psr7\Response), NULL)
+#3 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/TaskQueue.php(52): GuzzleHttp\Promise\Pr in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php on line 111
+[29-Nov-2025 10:39:02 Africa/Nairobi] PHP Fatal error:  Uncaught GuzzleHttp\Exception\ClientException: Client error: `POST https://api.africastalking.com/version1/messaging` resulted in a `401 Unauthorized` response:
+The supplied authentication is invalid
+ in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php:111
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Middleware.php(72): GuzzleHttp\Exception\RequestException::create(Object(GuzzleHttp\Psr7\Request), Object(GuzzleHttp\Psr7\Response), NULL, Array, NULL)
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(209): GuzzleHttp\Middleware::GuzzleHttp\{closure}(Object(GuzzleHttp\Psr7\Response))
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(158): GuzzleHttp\Promise\Promise::callHandler(1, Object(GuzzleHttp\Psr7\Response), NULL)
+#3 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/TaskQueue.php(52): GuzzleHttp\Promise\Pr in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php on line 111
+[29-Nov-2025 07:42:45 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[29-Nov-2025 19:48:12 Africa/Nairobi] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php on line 93
+[29-Nov-2025 19:48:12 Africa/Nairobi] PHP Fatal error:  Uncaught GuzzleHttp\Exception\ClientException: Client error: `POST https://api.africastalking.com/version1/messaging` resulted in a `401 Unauthorized` response:
+The supplied authentication is invalid
+ in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php:111
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Middleware.php(72): GuzzleHttp\Exception\RequestException::create(Object(GuzzleHttp\Psr7\Request), Object(GuzzleHttp\Psr7\Response), NULL, Array, NULL)
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(209): GuzzleHttp\Middleware::GuzzleHttp\{closure}(Object(GuzzleHttp\Psr7\Response))
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(158): GuzzleHttp\Promise\Promise::callHandler(1, Object(GuzzleHttp\Psr7\Response), NULL)
+#3 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/TaskQueue.php(52): GuzzleHttp\Promise\Pr in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php on line 111
+[29-Nov-2025 22:24:06 Africa/Nairobi] PHP Fatal error:  Uncaught GuzzleHttp\Exception\ClientException: Client error: `POST https://api.africastalking.com/version1/messaging` resulted in a `401 Unauthorized` response:
+The supplied authentication is invalid
+ in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php:111
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Middleware.php(72): GuzzleHttp\Exception\RequestException::create(Object(GuzzleHttp\Psr7\Request), Object(GuzzleHttp\Psr7\Response), NULL, Array, NULL)
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(209): GuzzleHttp\Middleware::GuzzleHttp\{closure}(Object(GuzzleHttp\Psr7\Response))
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(158): GuzzleHttp\Promise\Promise::callHandler(1, Object(GuzzleHttp\Psr7\Response), NULL)
+#3 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/TaskQueue.php(52): GuzzleHttp\Promise\Pr in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php on line 111
+[30-Nov-2025 08:35:40 Africa/Nairobi] PHP Fatal error:  Uncaught GuzzleHttp\Exception\ClientException: Client error: `POST https://api.africastalking.com/version1/messaging` resulted in a `401 Unauthorized` response:
+The supplied authentication is invalid
+ in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php:111
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Middleware.php(72): GuzzleHttp\Exception\RequestException::create(Object(GuzzleHttp\Psr7\Request), Object(GuzzleHttp\Psr7\Response), NULL, Array, NULL)
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(209): GuzzleHttp\Middleware::GuzzleHttp\{closure}(Object(GuzzleHttp\Psr7\Response))
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(158): GuzzleHttp\Promise\Promise::callHandler(1, Object(GuzzleHttp\Psr7\Response), NULL)
+#3 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/TaskQueue.php(52): GuzzleHttp\Promise\Pr in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php on line 111
+[30-Nov-2025 13:40:03 Africa/Nairobi] PHP Fatal error:  Uncaught GuzzleHttp\Exception\ClientException: Client error: `POST https://api.africastalking.com/version1/messaging` resulted in a `401 Unauthorized` response:
+The supplied authentication is invalid
+ in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php:111
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Middleware.php(72): GuzzleHttp\Exception\RequestException::create(Object(GuzzleHttp\Psr7\Request), Object(GuzzleHttp\Psr7\Response), NULL, Array, NULL)
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(209): GuzzleHttp\Middleware::GuzzleHttp\{closure}(Object(GuzzleHttp\Psr7\Response))
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(158): GuzzleHttp\Promise\Promise::callHandler(1, Object(GuzzleHttp\Psr7\Response), NULL)
+#3 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/TaskQueue.php(52): GuzzleHttp\Promise\Pr in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php on line 111
+[30-Nov-2025 20:09:13 Africa/Nairobi] PHP Fatal error:  Uncaught GuzzleHttp\Exception\ClientException: Client error: `POST https://api.africastalking.com/version1/messaging` resulted in a `401 Unauthorized` response:
+The supplied authentication is invalid
+ in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php:111
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Middleware.php(72): GuzzleHttp\Exception\RequestException::create(Object(GuzzleHttp\Psr7\Request), Object(GuzzleHttp\Psr7\Response), NULL, Array, NULL)
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(209): GuzzleHttp\Middleware::GuzzleHttp\{closure}(Object(GuzzleHttp\Psr7\Response))
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(158): GuzzleHttp\Promise\Promise::callHandler(1, Object(GuzzleHttp\Psr7\Response), NULL)
+#3 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/TaskQueue.php(52): GuzzleHttp\Promise\Pr in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php on line 111
+[30-Nov-2025 20:19:39 Africa/Nairobi] PHP Fatal error:  Uncaught GuzzleHttp\Exception\ClientException: Client error: `POST https://api.africastalking.com/version1/messaging` resulted in a `401 Unauthorized` response:
+The supplied authentication is invalid
+ in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php:111
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Middleware.php(72): GuzzleHttp\Exception\RequestException::create(Object(GuzzleHttp\Psr7\Request), Object(GuzzleHttp\Psr7\Response), NULL, Array, NULL)
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(209): GuzzleHttp\Middleware::GuzzleHttp\{closure}(Object(GuzzleHttp\Psr7\Response))
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(158): GuzzleHttp\Promise\Promise::callHandler(1, Object(GuzzleHttp\Psr7\Response), NULL)
+#3 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/TaskQueue.php(52): GuzzleHttp\Promise\Pr in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php on line 111
+[01-Dec-2025 06:55:02 Africa/Nairobi] PHP Fatal error:  Uncaught GuzzleHttp\Exception\ClientException: Client error: `POST https://api.africastalking.com/version1/messaging` resulted in a `401 Unauthorized` response:
+The supplied authentication is invalid
+ in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php:111
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Middleware.php(72): GuzzleHttp\Exception\RequestException::create(Object(GuzzleHttp\Psr7\Request), Object(GuzzleHttp\Psr7\Response), NULL, Array, NULL)
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(209): GuzzleHttp\Middleware::GuzzleHttp\{closure}(Object(GuzzleHttp\Psr7\Response))
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(158): GuzzleHttp\Promise\Promise::callHandler(1, Object(GuzzleHttp\Psr7\Response), NULL)
+#3 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/TaskQueue.php(52): GuzzleHttp\Promise\Pr in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php on line 111
+[01-Dec-2025 07:35:33 Africa/Nairobi] PHP Fatal error:  Uncaught GuzzleHttp\Exception\ClientException: Client error: `POST https://api.africastalking.com/version1/messaging` resulted in a `401 Unauthorized` response:
+The supplied authentication is invalid
+ in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php:111
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Middleware.php(72): GuzzleHttp\Exception\RequestException::create(Object(GuzzleHttp\Psr7\Request), Object(GuzzleHttp\Psr7\Response), NULL, Array, NULL)
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(209): GuzzleHttp\Middleware::GuzzleHttp\{closure}(Object(GuzzleHttp\Psr7\Response))
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(158): GuzzleHttp\Promise\Promise::callHandler(1, Object(GuzzleHttp\Psr7\Response), NULL)
+#3 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/TaskQueue.php(52): GuzzleHttp\Promise\Pr in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php on line 111
+[01-Dec-2025 08:27:36 Africa/Nairobi] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php on line 93
+[01-Dec-2025 08:27:36 Africa/Nairobi] PHP Fatal error:  Uncaught GuzzleHttp\Exception\ClientException: Client error: `POST https://api.africastalking.com/version1/messaging` resulted in a `401 Unauthorized` response:
+The supplied authentication is invalid
+ in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php:111
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Middleware.php(72): GuzzleHttp\Exception\RequestException::create(Object(GuzzleHttp\Psr7\Request), Object(GuzzleHttp\Psr7\Response), NULL, Array, NULL)
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(209): GuzzleHttp\Middleware::GuzzleHttp\{closure}(Object(GuzzleHttp\Psr7\Response))
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(158): GuzzleHttp\Promise\Promise::callHandler(1, Object(GuzzleHttp\Psr7\Response), NULL)
+#3 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/TaskQueue.php(52): GuzzleHttp\Promise\Pr in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php on line 111
+[01-Dec-2025 06:49:50 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[01-Dec-2025 07:16:34 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[01-Dec-2025 07:40:09 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[01-Dec-2025 10:41:00 Africa/Nairobi] PHP Fatal error:  Uncaught GuzzleHttp\Exception\ClientException: Client error: `POST https://api.africastalking.com/version1/messaging` resulted in a `401 Unauthorized` response:
+The supplied authentication is invalid
+ in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php:111
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Middleware.php(72): GuzzleHttp\Exception\RequestException::create(Object(GuzzleHttp\Psr7\Request), Object(GuzzleHttp\Psr7\Response), NULL, Array, NULL)
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(209): GuzzleHttp\Middleware::GuzzleHttp\{closure}(Object(GuzzleHttp\Psr7\Response))
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(158): GuzzleHttp\Promise\Promise::callHandler(1, Object(GuzzleHttp\Psr7\Response), NULL)
+#3 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/TaskQueue.php(52): GuzzleHttp\Promise\Pr in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php on line 111
+[01-Dec-2025 07:41:59 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[01-Dec-2025 09:47:45 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[01-Dec-2025 11:04:11 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[01-Dec-2025 12:46:24 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[01-Dec-2025 15:01:53 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[01-Dec-2025 18:27:12 Africa/Nairobi] PHP Fatal error:  Uncaught GuzzleHttp\Exception\ClientException: Client error: `POST https://api.africastalking.com/version1/messaging` resulted in a `401 Unauthorized` response:
+The supplied authentication is invalid
+ in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php:111
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Middleware.php(72): GuzzleHttp\Exception\RequestException::create(Object(GuzzleHttp\Psr7\Request), Object(GuzzleHttp\Psr7\Response), NULL, Array, NULL)
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(209): GuzzleHttp\Middleware::GuzzleHttp\{closure}(Object(GuzzleHttp\Psr7\Response))
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(158): GuzzleHttp\Promise\Promise::callHandler(1, Object(GuzzleHttp\Psr7\Response), NULL)
+#3 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/TaskQueue.php(52): GuzzleHttp\Promise\Pr in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php on line 111
+[01-Dec-2025 22:40:21 Africa/Nairobi] PHP Fatal error:  Uncaught GuzzleHttp\Exception\ClientException: Client error: `POST https://api.africastalking.com/version1/messaging` resulted in a `401 Unauthorized` response:
+The supplied authentication is invalid
+ in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php:111
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Middleware.php(72): GuzzleHttp\Exception\RequestException::create(Object(GuzzleHttp\Psr7\Request), Object(GuzzleHttp\Psr7\Response), NULL, Array, NULL)
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(209): GuzzleHttp\Middleware::GuzzleHttp\{closure}(Object(GuzzleHttp\Psr7\Response))
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(158): GuzzleHttp\Promise\Promise::callHandler(1, Object(GuzzleHttp\Psr7\Response), NULL)
+#3 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/TaskQueue.php(52): GuzzleHttp\Promise\Pr in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php on line 111
+[02-Dec-2025 07:11:34 Africa/Nairobi] PHP Fatal error:  Uncaught GuzzleHttp\Exception\ClientException: Client error: `POST https://api.africastalking.com/version1/messaging` resulted in a `401 Unauthorized` response:
+The supplied authentication is invalid
+ in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php:111
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Middleware.php(72): GuzzleHttp\Exception\RequestException::create(Object(GuzzleHttp\Psr7\Request), Object(GuzzleHttp\Psr7\Response), NULL, Array, NULL)
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(209): GuzzleHttp\Middleware::GuzzleHttp\{closure}(Object(GuzzleHttp\Psr7\Response))
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(158): GuzzleHttp\Promise\Promise::callHandler(1, Object(GuzzleHttp\Psr7\Response), NULL)
+#3 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/TaskQueue.php(52): GuzzleHttp\Promise\Pr in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php on line 111
+[02-Dec-2025 06:29:43 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[02-Dec-2025 09:57:13 Africa/Nairobi] PHP Fatal error:  Uncaught GuzzleHttp\Exception\ClientException: Client error: `POST https://api.africastalking.com/version1/messaging` resulted in a `401 Unauthorized` response:
+The supplied authentication is invalid
+ in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php:111
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Middleware.php(72): GuzzleHttp\Exception\RequestException::create(Object(GuzzleHttp\Psr7\Request), Object(GuzzleHttp\Psr7\Response), NULL, Array, NULL)
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(209): GuzzleHttp\Middleware::GuzzleHttp\{closure}(Object(GuzzleHttp\Psr7\Response))
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(158): GuzzleHttp\Promise\Promise::callHandler(1, Object(GuzzleHttp\Psr7\Response), NULL)
+#3 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/TaskQueue.php(52): GuzzleHttp\Promise\Pr in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php on line 111
+[02-Dec-2025 09:58:07 Africa/Nairobi] PHP Fatal error:  Uncaught GuzzleHttp\Exception\ClientException: Client error: `POST https://api.africastalking.com/version1/messaging` resulted in a `401 Unauthorized` response:
+The supplied authentication is invalid
+ in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php:111
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Middleware.php(72): GuzzleHttp\Exception\RequestException::create(Object(GuzzleHttp\Psr7\Request), Object(GuzzleHttp\Psr7\Response), NULL, Array, NULL)
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(209): GuzzleHttp\Middleware::GuzzleHttp\{closure}(Object(GuzzleHttp\Psr7\Response))
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(158): GuzzleHttp\Promise\Promise::callHandler(1, Object(GuzzleHttp\Psr7\Response), NULL)
+#3 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/TaskQueue.php(52): GuzzleHttp\Promise\Pr in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php on line 111
+[02-Dec-2025 07:14:25 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[02-Dec-2025 07:25:39 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[02-Dec-2025 07:35:57 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[02-Dec-2025 11:19:25 Africa/Nairobi] PHP Fatal error:  Uncaught GuzzleHttp\Exception\ClientException: Client error: `POST https://api.africastalking.com/version1/messaging` resulted in a `401 Unauthorized` response:
+The supplied authentication is invalid
+ in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php:111
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Middleware.php(72): GuzzleHttp\Exception\RequestException::create(Object(GuzzleHttp\Psr7\Request), Object(GuzzleHttp\Psr7\Response), NULL, Array, NULL)
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(209): GuzzleHttp\Middleware::GuzzleHttp\{closure}(Object(GuzzleHttp\Psr7\Response))
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/Promise.php(158): GuzzleHttp\Promise\Promise::callHandler(1, Object(GuzzleHttp\Psr7\Response), NULL)
+#3 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/promises/src/TaskQueue.php(52): GuzzleHttp\Promise\Pr in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Exception/RequestException.php on line 111
+[02-Dec-2025 08:30:24 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[02-Dec-2025 08:42:26 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[03-Dec-2025 08:44:51 Africa/Nairobi] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php on line 93
+[04-Dec-2025 14:27:58 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[05-Dec-2025 07:52:11 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[05-Dec-2025 07:56:43 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[05-Dec-2025 07:59:15 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[05-Dec-2025 09:08:04 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[05-Dec-2025 10:14:48 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[05-Dec-2025 12:27:47 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[06-Dec-2025 06:21:06 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[06-Dec-2025 07:06:36 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[06-Dec-2025 07:24:55 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[08-Dec-2025 06:49:42 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[08-Dec-2025 09:39:58 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[08-Dec-2025 10:07:31 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[09-Dec-2025 06:47:57 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[09-Dec-2025 07:45:03 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[09-Dec-2025 09:10:58 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[10-Dec-2025 06:14:15 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[11-Dec-2025 08:02:57 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[11-Dec-2025 09:06:13 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[11-Dec-2025 12:02:40 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[11-Dec-2025 16:08:32 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[13-Dec-2025 05:53:37 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[13-Dec-2025 09:29:39 Africa/Nairobi] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php on line 93
+[13-Dec-2025 07:10:53 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[13-Dec-2025 08:12:45 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[14-Dec-2025 11:56:39 Africa/Nairobi] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php on line 93
+[15-Dec-2025 06:21:48 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[16-Dec-2025 07:56:23 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[16-Dec-2025 11:21:24 Africa/Nairobi] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php on line 93
+[17-Dec-2025 06:58:26 UTC] PHP Warning:  mysqli_connect(): (08004/1040): Too many connections in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 2
+[17-Dec-2025 07:57:42 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[17-Dec-2025 07:58:38 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[17-Dec-2025 09:05:18 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[18-Dec-2025 07:53:59 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[18-Dec-2025 11:45:04 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[19-Dec-2025 06:51:53 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[19-Dec-2025 11:23:17 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[19-Dec-2025 13:03:04 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[20-Dec-2025 06:30:01 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[20-Dec-2025 08:01:38 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[22-Dec-2025 06:56:38 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[22-Dec-2025 07:47:01 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[22-Dec-2025 09:51:11 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[22-Dec-2025 11:47:18 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[23-Dec-2025 07:22:22 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[24-Dec-2025 09:04:18 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[24-Dec-2025 12:59:12 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[27-Dec-2025 05:56:00 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[29-Dec-2025 09:07:21 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[29-Dec-2025 09:08:25 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[29-Dec-2025 12:37:40 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[30-Dec-2025 07:43:16 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[30-Dec-2025 18:58:19 Africa/Nairobi] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php on line 93
+[31-Dec-2025 06:50:43 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[02-Jan-2026 06:11:03 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[02-Jan-2026 07:18:54 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[03-Jan-2026 06:24:02 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[05-Jan-2026 11:39:16 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[06-Jan-2026 07:53:35 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[06-Jan-2026 08:57:43 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[06-Jan-2026 13:43:26 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[06-Jan-2026 14:26:39 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[07-Jan-2026 05:42:26 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[07-Jan-2026 06:26:17 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[07-Jan-2026 06:53:41 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[07-Jan-2026 08:54:24 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[07-Jan-2026 09:43:28 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[08-Jan-2026 06:33:33 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[08-Jan-2026 07:20:01 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[09-Jan-2026 08:06:01 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[12-Jan-2026 06:09:11 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[12-Jan-2026 07:43:42 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[12-Jan-2026 08:39:57 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[12-Jan-2026 14:40:03 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[13-Jan-2026 07:14:14 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[13-Jan-2026 14:06:44 Africa/Nairobi] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php on line 93
+[13-Jan-2026 11:46:41 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[14-Jan-2026 07:25:24 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[14-Jan-2026 08:17:11 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[14-Jan-2026 12:23:23 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[14-Jan-2026 15:45:23 Africa/Nairobi] PHP Fatal error:  Uncaught GuzzleHttp\Exception\ConnectException: cURL error 7: Failed to connect to api.africastalking.com port 443: Connection refused (see https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://api.africastalking.com/version1/messaging in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Handler/CurlFactory.php:275
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Handler/CurlFactory.php(205): GuzzleHttp\Handler\CurlFactory::createRejection(Object(GuzzleHttp\Handler\EasyHandle), Array)
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Handler/CurlFactory.php(157): GuzzleHttp\Handler\CurlFactory::finishError(Object(GuzzleHttp\Handler\CurlHandler), Object(GuzzleHttp\Handler\EasyHandle), Object(GuzzleHttp\Handler\CurlFactory))
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Handler/CurlHandler.php(47): GuzzleHttp\Handler\CurlFactory::finish(Object(GuzzleHttp\Handler\CurlHandler), Object(G in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/guzzlehttp/guzzle/src/Handler/CurlFactory.php on line 275
+[14-Jan-2026 13:20:01 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[15-Jan-2026 06:51:52 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[15-Jan-2026 07:54:57 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[15-Jan-2026 13:27:14 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[16-Jan-2026 11:08:08 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[16-Jan-2026 12:21:42 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[17-Jan-2026 09:29:39 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[19-Jan-2026 06:50:16 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[19-Jan-2026 09:06:48 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php on line 130
+[19-Jan-2026 09:06:48 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php on line 131
+[20-Jan-2026 07:42:20 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[21-Jan-2026 10:25:46 Africa/Nairobi] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php on line 93
+[21-Jan-2026 10:05:37 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[21-Jan-2026 11:14:12 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[22-Jan-2026 08:39:51 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[23-Jan-2026 12:54:19 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[26-Jan-2026 07:10:04 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[26-Jan-2026 12:44:29 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[27-Jan-2026 06:40:40 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[27-Jan-2026 08:43:38 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[27-Jan-2026 20:16:51 Africa/Nairobi] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php on line 93
+[30-Jan-2026 12:32:06 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[31-Jan-2026 06:52:03 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[02-Feb-2026 07:17:00 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[02-Feb-2026 08:00:22 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[02-Feb-2026 08:29:29 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[02-Feb-2026 10:31:20 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[02-Feb-2026 11:45:12 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[02-Feb-2026 12:07:38 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[02-Feb-2026 12:42:38 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[04-Feb-2026 07:42:50 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php on line 130
+[04-Feb-2026 07:42:50 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php on line 131
+[04-Feb-2026 07:46:50 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[04-Feb-2026 08:18:24 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[04-Feb-2026 09:37:18 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[04-Feb-2026 11:00:52 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[04-Feb-2026 11:24:37 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[04-Feb-2026 11:24:52 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[04-Feb-2026 11:25:47 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[04-Feb-2026 11:26:05 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[04-Feb-2026 11:26:35 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[04-Feb-2026 11:55:15 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[04-Feb-2026 12:30:33 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[06-Feb-2026 06:54:04 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[06-Feb-2026 08:02:07 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[06-Feb-2026 09:00:36 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[06-Feb-2026 12:24:23 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[06-Feb-2026 12:28:50 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[06-Feb-2026 12:33:57 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[09-Feb-2026 07:02:59 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[09-Feb-2026 09:00:19 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[09-Feb-2026 10:08:23 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[09-Feb-2026 12:35:50 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[10-Feb-2026 06:35:43 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[10-Feb-2026 06:53:12 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[10-Feb-2026 07:59:06 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[10-Feb-2026 08:42:49 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[10-Feb-2026 10:54:39 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[10-Feb-2026 11:43:59 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[10-Feb-2026 12:14:17 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[11-Feb-2026 06:48:49 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[11-Feb-2026 07:26:24 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[11-Feb-2026 09:01:11 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[11-Feb-2026 09:03:16 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[11-Feb-2026 09:17:09 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[12-Feb-2026 06:37:10 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[12-Feb-2026 11:05:41 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[13-Feb-2026 06:55:25 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[13-Feb-2026 08:45:20 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[14-Feb-2026 08:28:50 Africa/Nairobi] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php on line 93
+[14-Feb-2026 07:09:43 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[14-Feb-2026 14:54:22 Africa/Nairobi] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php on line 93
+[16-Feb-2026 06:38:29 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[16-Feb-2026 07:29:41 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[16-Feb-2026 14:51:39 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[17-Feb-2026 07:52:49 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[17-Feb-2026 08:47:58 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[17-Feb-2026 09:31:26 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[18-Feb-2026 07:58:42 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[18-Feb-2026 09:40:43 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[18-Feb-2026 10:23:03 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[18-Feb-2026 13:47:12 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[19-Feb-2026 08:30:38 Africa/Nairobi] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php on line 93
+[19-Feb-2026 09:35:32 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[20-Feb-2026 07:01:28 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[20-Feb-2026 15:21:50 Africa/Nairobi] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php on line 93
+[20-Feb-2026 14:14:03 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[23-Feb-2026 08:53:20 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[23-Feb-2026 12:05:01 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[23-Feb-2026 12:41:56 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[23-Feb-2026 14:26:20 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[24-Feb-2026 06:59:51 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[24-Feb-2026 08:26:24 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[24-Feb-2026 13:00:02 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[24-Feb-2026 21:53:18 Africa/Nairobi] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php on line 93
+[25-Feb-2026 05:28:44 UTC] PHP Warning:  mysqli_connect(): (08004/1040): Too many connections in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 2
+[25-Feb-2026 06:16:42 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[26-Feb-2026 12:11:08 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[26-Feb-2026 12:12:41 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[27-Feb-2026 08:01:45 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[28-Feb-2026 08:35:45 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[28-Feb-2026 09:29:30 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[03-Mar-2026 12:54:39 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[03-Mar-2026 13:36:20 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[03-Mar-2026 13:37:30 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[04-Mar-2026 06:55:02 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[04-Mar-2026 08:17:19 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[04-Mar-2026 11:34:17 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[04-Mar-2026 14:09:20 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[05-Mar-2026 08:09:55 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[05-Mar-2026 09:36:11 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[07-Mar-2026 07:18:02 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[07-Mar-2026 08:20:34 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[09-Mar-2026 07:02:46 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[09-Mar-2026 13:13:42 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[10-Mar-2026 07:06:58 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[10-Mar-2026 11:31:36 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[12-Mar-2026 08:14:19 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[12-Mar-2026 09:46:18 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[12-Mar-2026 10:58:40 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[13-Mar-2026 07:07:55 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[13-Mar-2026 10:10:50 UTC] PHP Warning:  mysqli_connect(): (08004/1040): Too many connections in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 2
+[13-Mar-2026 10:11:21 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[13-Mar-2026 23:31:25 Africa/Nairobi] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php on line 93
+[14-Mar-2026 06:47:42 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[14-Mar-2026 07:29:50 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[14-Mar-2026 07:46:23 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[16-Mar-2026 07:02:44 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[16-Mar-2026 10:00:05 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[16-Mar-2026 13:50:32 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[17-Mar-2026 06:49:23 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[17-Mar-2026 10:06:48 Africa/Nairobi] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php on line 93
+[17-Mar-2026 07:43:11 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[17-Mar-2026 09:57:20 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[17-Mar-2026 13:09:41 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[18-Mar-2026 06:51:02 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[18-Mar-2026 08:59:45 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[18-Mar-2026 10:06:14 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[18-Mar-2026 10:34:37 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[19-Mar-2026 06:33:09 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[19-Mar-2026 06:37:13 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[19-Mar-2026 07:58:29 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[19-Mar-2026 08:04:44 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[19-Mar-2026 08:59:16 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[19-Mar-2026 09:19:32 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[19-Mar-2026 11:37:17 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[19-Mar-2026 13:14:15 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[19-Mar-2026 15:22:21 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[20-Mar-2026 06:44:42 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[20-Mar-2026 09:31:53 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[21-Mar-2026 06:29:00 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[21-Mar-2026 07:20:03 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[21-Mar-2026 08:32:24 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[21-Mar-2026 08:44:50 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[22-Mar-2026 08:08:47 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[23-Mar-2026 07:54:27 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[23-Mar-2026 12:03:58 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[23-Mar-2026 13:23:25 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[24-Mar-2026 07:46:20 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[24-Mar-2026 07:49:37 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[24-Mar-2026 08:53:05 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[24-Mar-2026 09:44:51 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[24-Mar-2026 12:54:18 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[24-Mar-2026 17:38:39 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[25-Mar-2026 07:15:10 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[25-Mar-2026 08:10:41 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[25-Mar-2026 08:54:54 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[25-Mar-2026 09:07:50 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[25-Mar-2026 10:24:28 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[26-Mar-2026 04:49:19 UTC] PHP Warning:  mysqli_connect(): (08004/1040): Too many connections in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 2
+[26-Mar-2026 08:19:55 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[26-Mar-2026 08:41:05 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[26-Mar-2026 09:46:23 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[26-Mar-2026 14:19:04 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[27-Mar-2026 06:58:15 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[27-Mar-2026 08:38:21 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[27-Mar-2026 09:49:20 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[27-Mar-2026 12:24:09 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[27-Mar-2026 12:26:01 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[27-Mar-2026 12:51:02 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[27-Mar-2026 12:51:16 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[27-Mar-2026 12:51:34 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[28-Mar-2026 11:26:56 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[30-Mar-2026 07:18:08 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[30-Mar-2026 07:18:31 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[31-Mar-2026 07:58:57 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[31-Mar-2026 07:59:18 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[31-Mar-2026 07:59:44 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[31-Mar-2026 08:00:18 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[31-Mar-2026 08:49:00 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[31-Mar-2026 13:24:21 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[01-Apr-2026 06:15:57 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[02-Apr-2026 10:54:04 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[04-Apr-2026 14:14:51 Africa/Nairobi] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php on line 93
+[06-Apr-2026 06:33:04 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[06-Apr-2026 06:33:20 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[06-Apr-2026 06:33:38 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[06-Apr-2026 06:43:14 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[07-Apr-2026 07:33:16 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[07-Apr-2026 08:10:41 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[07-Apr-2026 08:11:09 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[07-Apr-2026 08:41:02 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[07-Apr-2026 09:17:00 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[07-Apr-2026 20:55:51 Africa/Nairobi] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php on line 93
+[08-Apr-2026 08:51:53 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[09-Apr-2026 10:03:14 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[09-Apr-2026 11:19:15 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[09-Apr-2026 11:48:34 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[10-Apr-2026 07:46:17 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[10-Apr-2026 07:46:41 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[10-Apr-2026 10:22:56 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[10-Apr-2026 11:00:22 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[11-Apr-2026 06:41:13 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[11-Apr-2026 08:40:45 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[11-Apr-2026 13:57:00 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[11-Apr-2026 15:13:41 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[11-Apr-2026 15:14:42 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[11-Apr-2026 15:16:28 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php on line 130
+[11-Apr-2026 15:16:28 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php on line 131
+[11-Apr-2026 15:16:34 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[11-Apr-2026 20:17:43 Africa/Nairobi] PHP Warning:  require_once(/home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/composer/autoload_real.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/autoload.php on line 23
+[11-Apr-2026 20:17:43 Africa/Nairobi] PHP Fatal error:  require_once(): Failed opening required '/home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/composer/autoload_real.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/autoload.php on line 23
+[12-Apr-2026 11:17:58 Africa/Nairobi] PHP Warning:  require_once(/home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/composer/autoload_real.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/autoload.php on line 23
+[12-Apr-2026 11:17:58 Africa/Nairobi] PHP Fatal error:  require_once(): Failed opening required '/home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/composer/autoload_real.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/autoload.php on line 23
+[12-Apr-2026 12:16:47 Africa/Nairobi] PHP Warning:  require_once(/home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/composer/autoload_real.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/autoload.php on line 23
+[12-Apr-2026 12:16:47 Africa/Nairobi] PHP Fatal error:  require_once(): Failed opening required '/home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/composer/autoload_real.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/autoload.php on line 23
+[12-Apr-2026 19:08:35 Africa/Nairobi] PHP Warning:  require_once(/home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/composer/autoload_real.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/autoload.php on line 23
+[12-Apr-2026 19:08:35 Africa/Nairobi] PHP Fatal error:  require_once(): Failed opening required '/home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/composer/autoload_real.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/autoload.php on line 23
+[12-Apr-2026 21:48:44 Africa/Nairobi] PHP Warning:  require_once(/home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/composer/autoload_real.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/autoload.php on line 23
+[12-Apr-2026 21:48:44 Africa/Nairobi] PHP Fatal error:  require_once(): Failed opening required '/home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/composer/autoload_real.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/autoload.php on line 23
+[12-Apr-2026 22:30:55 Africa/Nairobi] PHP Warning:  require_once(/home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/composer/autoload_real.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/autoload.php on line 23
+[12-Apr-2026 22:30:55 Africa/Nairobi] PHP Fatal error:  require_once(): Failed opening required '/home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/composer/autoload_real.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/autoload.php on line 23
+[12-Apr-2026 23:10:39 Africa/Nairobi] PHP Warning:  require_once(/home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/composer/autoload_real.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/autoload.php on line 23
+[12-Apr-2026 23:10:39 Africa/Nairobi] PHP Fatal error:  require_once(): Failed opening required '/home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/composer/autoload_real.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/autoload.php on line 23
+[13-Apr-2026 10:46:49 Africa/Nairobi] PHP Warning:  require_once(/home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/composer/autoload_real.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/autoload.php on line 23
+[13-Apr-2026 10:46:49 Africa/Nairobi] PHP Fatal error:  require_once(): Failed opening required '/home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/composer/autoload_real.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/autoload.php on line 23
+[13-Apr-2026 08:10:05 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[13-Apr-2026 08:23:34 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[13-Apr-2026 09:06:15 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[13-Apr-2026 12:14:54 Africa/Nairobi] PHP Warning:  require_once(/home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/composer/autoload_real.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/autoload.php on line 23
+[13-Apr-2026 12:14:54 Africa/Nairobi] PHP Fatal error:  require_once(): Failed opening required '/home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/composer/autoload_real.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/autoload.php on line 23
+[13-Apr-2026 09:19:24 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[13-Apr-2026 13:14:07 Africa/Nairobi] PHP Warning:  require_once(/home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/composer/autoload_real.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/autoload.php on line 23
+[13-Apr-2026 13:14:07 Africa/Nairobi] PHP Fatal error:  require_once(): Failed opening required '/home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/composer/autoload_real.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/autoload.php on line 23
+[13-Apr-2026 10:16:34 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[13-Apr-2026 10:27:09 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[13-Apr-2026 16:19:11 Africa/Nairobi] PHP Warning:  require_once(/home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/composer/autoload_real.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/autoload.php on line 23
+[13-Apr-2026 16:19:11 Africa/Nairobi] PHP Fatal error:  require_once(): Failed opening required '/home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/composer/autoload_real.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/autoload.php on line 23
+[13-Apr-2026 16:43:01 Africa/Nairobi] PHP Warning:  require_once(/home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/composer/autoload_real.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/autoload.php on line 23
+[13-Apr-2026 16:43:01 Africa/Nairobi] PHP Fatal error:  require_once(): Failed opening required '/home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/composer/autoload_real.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/autoload.php on line 23
+[13-Apr-2026 17:32:25 Africa/Nairobi] PHP Warning:  require_once(/home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/composer/autoload_real.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/autoload.php on line 23
+[13-Apr-2026 17:32:25 Africa/Nairobi] PHP Fatal error:  require_once(): Failed opening required '/home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/composer/autoload_real.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/autoload.php on line 23
+[13-Apr-2026 20:28:53 Africa/Nairobi] PHP Warning:  require_once(/home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/composer/autoload_real.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/autoload.php on line 23
+[13-Apr-2026 20:28:53 Africa/Nairobi] PHP Fatal error:  require_once(): Failed opening required '/home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/composer/autoload_real.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/autoload.php on line 23
+[13-Apr-2026 20:29:34 Africa/Nairobi] PHP Warning:  require_once(/home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/composer/autoload_real.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/autoload.php on line 23
+[13-Apr-2026 20:29:34 Africa/Nairobi] PHP Fatal error:  require_once(): Failed opening required '/home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/composer/autoload_real.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/autoload.php on line 23
+[13-Apr-2026 21:59:59 Africa/Nairobi] PHP Warning:  require_once(/home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/composer/autoload_real.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/autoload.php on line 23
+[13-Apr-2026 21:59:59 Africa/Nairobi] PHP Fatal error:  require_once(): Failed opening required '/home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/composer/autoload_real.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/autoload.php on line 23
+[14-Apr-2026 06:53:55 Africa/Nairobi] PHP Warning:  require_once(/home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/composer/autoload_real.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/autoload.php on line 23
+[14-Apr-2026 06:53:55 Africa/Nairobi] PHP Fatal error:  require_once(): Failed opening required '/home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/composer/autoload_real.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/autoload.php on line 23
+[14-Apr-2026 10:20:40 Africa/Nairobi] PHP Warning:  require_once(/home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/composer/autoload_real.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/autoload.php on line 23
+[14-Apr-2026 10:20:40 Africa/Nairobi] PHP Fatal error:  require_once(): Failed opening required '/home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/composer/autoload_real.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/autoload.php on line 23
+[14-Apr-2026 07:22:33 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[14-Apr-2026 10:29:17 Africa/Nairobi] PHP Warning:  require_once(/home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/composer/autoload_real.php): failed to open stream: No such file or directory in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/autoload.php on line 23
+[14-Apr-2026 10:29:17 Africa/Nairobi] PHP Fatal error:  require_once(): Failed opening required '/home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/composer/autoload_real.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/xygbfpsg/grazuri.uzuriapps.xyz/notifs/vendor/autoload.php on line 23
+[14-Apr-2026 07:33:19 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[14-Apr-2026 08:01:07 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[14-Apr-2026 09:46:36 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[14-Apr-2026 10:06:41 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[15-Apr-2026 06:39:30 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[15-Apr-2026 07:25:05 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[15-Apr-2026 07:25:20 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[15-Apr-2026 08:04:14 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[15-Apr-2026 15:56:29 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[16-Apr-2026 08:11:52 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[16-Apr-2026 08:13:06 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[17-Apr-2026 09:13:46 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[17-Apr-2026 09:14:35 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[17-Apr-2026 15:41:07 Africa/Nairobi] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php on line 93
+[17-Apr-2026 18:51:08 Africa/Nairobi] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php on line 93
+[18-Apr-2026 06:50:37 Africa/Nairobi] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php on line 93
+[18-Apr-2026 06:16:51 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[20-Apr-2026 13:56:09 Africa/Nairobi] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php on line 93
+[21-Apr-2026 07:25:36 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[21-Apr-2026 08:16:57 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[21-Apr-2026 10:29:14 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[21-Apr-2026 11:03:17 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[21-Apr-2026 13:14:23 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[22-Apr-2026 06:14:35 Africa/Nairobi] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php on line 93
+[22-Apr-2026 13:23:30 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[23-Apr-2026 15:24:12 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[22-May-2026 13:32:42 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[22-May-2026 13:54:31 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[22-May-2026 18:14:00 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[22-May-2026 20:21:15 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[23-May-2026 05:07:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[23-May-2026 05:12:51 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[23-May-2026 06:23:37 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[23-May-2026 06:33:46 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[23-May-2026 13:48:36 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[24-May-2026 07:44:06 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[24-May-2026 15:25:08 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[24-May-2026 20:13:07 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[25-May-2026 05:18:51 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[25-May-2026 05:23:56 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[25-May-2026 05:44:33 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[25-May-2026 07:52:46 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[25-May-2026 09:14:10 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[25-May-2026 10:36:25 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[25-May-2026 13:39:51 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[25-May-2026 14:26:06 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[25-May-2026 16:41:44 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[26-May-2026 07:59:54 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[26-May-2026 09:45:01 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[26-May-2026 09:47:22 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[26-May-2026 14:26:47 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[26-May-2026 16:42:24 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[26-May-2026 18:04:06 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[26-May-2026 18:15:16 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[26-May-2026 18:51:45 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[26-May-2026 19:25:51 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[27-May-2026 05:03:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[27-May-2026 06:38:46 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[27-May-2026 06:56:11 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[27-May-2026 21:29:27 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[28-May-2026 03:58:47 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[28-May-2026 08:43:33 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[28-May-2026 10:29:19 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[28-May-2026 12:35:33 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[28-May-2026 12:57:51 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[28-May-2026 13:00:05 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[28-May-2026 13:46:07 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[28-May-2026 13:46:08 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[28-May-2026 14:18:51 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[28-May-2026 15:49:40 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[28-May-2026 18:19:50 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[28-May-2026 20:01:43 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[28-May-2026 21:03:48 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[28-May-2026 23:45:01 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[29-May-2026 03:07:34 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[29-May-2026 03:52:02 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[29-May-2026 05:08:29 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[29-May-2026 05:19:29 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[29-May-2026 07:26:40 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[29-May-2026 07:36:15 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[29-May-2026 09:06:11 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[29-May-2026 09:26:23 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[29-May-2026 09:38:39 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[29-May-2026 11:30:51 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[29-May-2026 12:58:28 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[29-May-2026 13:54:48 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[29-May-2026 15:10:11 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[29-May-2026 15:10:11 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[29-May-2026 15:24:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[29-May-2026 15:24:05 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[29-May-2026 15:24:10 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[29-May-2026 15:24:12 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[29-May-2026 15:24:27 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[29-May-2026 15:24:28 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[29-May-2026 15:24:29 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[29-May-2026 15:24:30 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[29-May-2026 15:42:05 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[29-May-2026 15:43:07 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[29-May-2026 16:05:17 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[29-May-2026 16:20:24 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[29-May-2026 16:20:24 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[29-May-2026 16:29:48 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[29-May-2026 16:30:46 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[29-May-2026 16:56:28 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[29-May-2026 16:56:32 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[29-May-2026 17:07:37 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[29-May-2026 17:38:44 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[29-May-2026 20:41:28 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[29-May-2026 21:47:43 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[29-May-2026 21:47:43 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[29-May-2026 21:47:45 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[29-May-2026 21:47:45 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[29-May-2026 22:04:50 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[29-May-2026 23:00:26 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[29-May-2026 23:55:12 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[30-May-2026 00:41:06 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[30-May-2026 02:16:11 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[30-May-2026 05:21:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[30-May-2026 06:07:52 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[30-May-2026 06:28:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[30-May-2026 07:13:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[30-May-2026 07:13:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[30-May-2026 09:50:18 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[30-May-2026 11:45:07 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[30-May-2026 12:07:02 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[30-May-2026 12:07:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[30-May-2026 12:07:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[30-May-2026 12:43:31 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[30-May-2026 12:43:34 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[30-May-2026 16:01:12 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[30-May-2026 16:04:39 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[30-May-2026 17:09:37 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[30-May-2026 17:24:08 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[30-May-2026 17:25:24 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[30-May-2026 17:53:29 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[30-May-2026 18:26:47 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[30-May-2026 19:17:33 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[30-May-2026 19:51:32 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[30-May-2026 19:52:45 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[30-May-2026 19:54:59 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[30-May-2026 19:55:00 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[30-May-2026 20:30:35 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[30-May-2026 20:35:29 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[30-May-2026 20:35:29 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[30-May-2026 20:55:05 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[30-May-2026 21:39:33 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[30-May-2026 21:39:34 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[30-May-2026 21:39:34 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[30-May-2026 21:39:34 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[30-May-2026 22:10:49 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[30-May-2026 22:15:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[31-May-2026 04:17:39 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[31-May-2026 09:07:37 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[31-May-2026 10:36:22 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[31-May-2026 10:36:22 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[31-May-2026 11:08:25 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[31-May-2026 11:08:32 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[31-May-2026 11:08:43 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[31-May-2026 11:08:49 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[31-May-2026 11:08:50 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[31-May-2026 11:08:57 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[31-May-2026 11:09:16 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[31-May-2026 11:09:17 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[31-May-2026 11:20:54 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[31-May-2026 11:20:58 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[31-May-2026 11:26:21 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[31-May-2026 11:45:12 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[31-May-2026 11:45:15 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[31-May-2026 12:05:11 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[31-May-2026 12:11:05 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[31-May-2026 12:26:30 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[31-May-2026 12:26:33 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[31-May-2026 12:53:56 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[31-May-2026 12:53:58 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[31-May-2026 13:46:39 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[31-May-2026 13:46:40 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[31-May-2026 15:39:43 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[31-May-2026 17:05:56 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[31-May-2026 17:10:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[31-May-2026 21:40:41 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[31-May-2026 21:40:41 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[31-May-2026 21:40:42 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[31-May-2026 21:40:42 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[01-Jun-2026 00:24:32 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/config/connect.php on line 10
+[01-Jun-2026 05:44:26 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[01-Jun-2026 06:22:02 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[01-Jun-2026 06:35:10 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php:2
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php(2): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/config/session.php(1): include('/home/xygbfpsg/...')
+#2 /home/xygbfpsg/grazuri.uzuriapps.xyz/SasaPayIPN.php(1): include('/home/xygbfpsg/...')
+#3 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/connect.php on line 2
+[01-Jun-2026 06:43:00 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'xygbfpsg_graz'@'localhost' (using password: YES) in /home/xygbfpsg/grazuri.uzuriapps.xyz/GRAZURIHOLDER/config/connect.php:10
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/GRAZURIHOLDER/config/connect.php(10): mysqli_connect('localhost', 'xygbfpsg_graz', Object(SensitiveParameterValue), 'xygbfpsg_loans')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/GRAZURIHOLDER/index.php(13): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/GRAZURIHOLDER/config/connect.php on line 10

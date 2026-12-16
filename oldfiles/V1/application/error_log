@@ -1,0 +1,140 @@
+[04-Dec-2024 13:31:37 UTC] PHP Fatal error:  Uncaught ArgumentCountError: explode() expects at least 2 arguments, 1 given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/applynewloan_data.php:3
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/applynewloan_data.php(3): explode('Haven Grazuri I...')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/applynewloan.php(23): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/applynewloan_data.php on line 3
+[04-Dec-2024 13:31:43 UTC] PHP Fatal error:  Uncaught ArgumentCountError: explode() expects at least 2 arguments, 1 given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/applynewloan_data.php:3
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/applynewloan_data.php(3): explode('Haven Grazuri I...')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/applynewloan.php(23): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/applynewloan_data.php on line 3
+[04-Dec-2024 13:51:20 UTC] PHP Fatal error:  Uncaught ArgumentCountError: explode() expects at least 2 arguments, 1 given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/applynewloan_data.php:3
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/applynewloan_data.php(3): explode('Haven Grazuri I...')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/applynewloan.php(23): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/applynewloan_data.php on line 3
+[04-Dec-2024 13:51:23 UTC] PHP Fatal error:  Uncaught ArgumentCountError: explode() expects at least 2 arguments, 1 given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/applynewloan_data.php:3
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/applynewloan_data.php(3): explode('Haven Grazuri I...')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/applynewloan.php(23): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/applynewloan_data.php on line 3
+[04-Dec-2024 13:51:48 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Incorrect TIMESTAMP value: '' in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1780
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php(1780): mysqli_query(Object(mysqli), 'SELECT balance ...')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1780
+[04-Dec-2024 13:51:58 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Incorrect TIMESTAMP value: '' in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1780
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php(1780): mysqli_query(Object(mysqli), 'SELECT balance ...')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1780
+[04-Dec-2024 13:52:24 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Incorrect TIMESTAMP value: '' in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1780
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php(1780): mysqli_query(Object(mysqli), 'SELECT balance ...')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1780
+[04-Dec-2024 13:54:26 UTC] PHP Fatal error:  Uncaught ArgumentCountError: explode() expects at least 2 arguments, 1 given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/applynewloan_data.php:3
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/applynewloan_data.php(3): explode('Haven Grazuri I...')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/applynewloan.php(23): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/applynewloan_data.php on line 3
+[04-Dec-2024 13:55:24 UTC] PHP Fatal error:  Uncaught ArgumentCountError: explode() expects at least 2 arguments, 1 given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/applynewloan_data.php:3
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/applynewloan_data.php(3): explode('Haven Grazuri I...')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/applynewloan.php(23): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/applynewloan_data.php on line 3
+[04-Dec-2024 14:04:37 UTC] PHP Fatal error:  Uncaught ArgumentCountError: explode() expects at least 2 arguments, 1 given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/applynewloan_data.php:3
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/applynewloan_data.php(3): explode('Haven Grazuri I...')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/applynewloan.php(23): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/applynewloan_data.php on line 3
+[04-Dec-2024 14:13:17 UTC] PHP Fatal error:  Uncaught TypeError: Unsupported operand types: int + string in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:2696
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 2696
+[04-Dec-2024 14:13:43 UTC] PHP Fatal error:  Uncaught TypeError: Unsupported operand types: int + string in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:2696
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 2696
+[04-Dec-2024 14:13:49 UTC] PHP Fatal error:  Uncaught TypeError: Unsupported operand types: int + string in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:2696
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 2696
+[04-Dec-2024 14:34:56 UTC] PHP Fatal error:  Uncaught ArgumentCountError: explode() expects at least 2 arguments, 1 given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/applynewloan_data.php:3
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/applynewloan_data.php(3): explode('Haven Grazuri I...')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/applynewloan.php(23): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/applynewloan_data.php on line 3
+[04-Dec-2024 14:35:04 UTC] PHP Fatal error:  Uncaught ArgumentCountError: explode() expects at least 2 arguments, 1 given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/applynewloan_data.php:3
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/applynewloan_data.php(3): explode('Haven Grazuri I...')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/applynewloan.php(23): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/applynewloan_data.php on line 3
+[05-Dec-2024 07:34:41 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Incorrect TIMESTAMP value: '' in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1780
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php(1780): mysqli_query(Object(mysqli), 'SELECT balance ...')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1780
+[05-Dec-2024 07:35:42 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Incorrect TIMESTAMP value: '' in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1780
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php(1780): mysqli_query(Object(mysqli), 'SELECT balance ...')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1780
+[05-Dec-2024 11:40:43 UTC] PHP Fatal error:  Uncaught TypeError: Unsupported operand types: int + string in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:2696
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include()
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 2696
+[06-Dec-2024 09:04:31 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Incorrect TIMESTAMP value: '' in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1780
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php(1780): mysqli_query(Object(mysqli), 'SELECT balance ...')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1780
+[06-Dec-2024 09:04:59 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Incorrect TIMESTAMP value: '' in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php:1780
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php(1780): mysqli_query(Object(mysqli), 'SELECT balance ...')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/viewborrowersloan.php(22): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/viewborrowers_loans.php on line 1780
+[06-Dec-2024 09:34:54 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Incorrect TIMESTAMP value: '' in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/ajax_loan.php:21
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/ajax_loan.php(21): mysqli_query(Object(mysqli), 'SELECT balance ...')
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/ajax_loan.php on line 21
+[06-Dec-2024 09:35:28 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'BSH' in 'where clause' in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/process_payment.php:73
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/process_payment.php(73): mysqli_query(Object(mysqli), 'select sum(amou...')
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/process_payment.php on line 73
+[06-Dec-2024 09:36:01 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'BSH' in 'where clause' in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/process_payment.php:73
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/process_payment.php(73): mysqli_query(Object(mysqli), 'select sum(amou...')
+#1 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/process_payment.php on line 73
+[07-Dec-2024 07:40:41 UTC] PHP Fatal error:  Uncaught ArgumentCountError: explode() expects at least 2 arguments, 1 given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/applynewloan_data.php:3
+Stack trace:
+#0 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/applynewloan_data.php(3): explode('Haven Grazuri I...')
+#1 /home/xygbfpsg/grazuri.uzuriapps.xyz/application/applynewloan.php(23): include('/home/xygbfpsg/...')
+#2 {main}
+  thrown in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/applynewloan_data.php on line 3
+[07-Dec-2024 10:53:23 UTC] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/ajax_loan.php on line 21
+[07-Dec-2024 10:53:46 UTC] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/process_payment.php on line 73
+[07-Dec-2024 10:53:46 UTC] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/process_payment.php on line 80

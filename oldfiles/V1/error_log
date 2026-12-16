@@ -1,0 +1,5 @@
+[09-Dec-2024 11:05:40 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[09-Dec-2024 14:07:17 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[10-Dec-2024 04:46:52 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[10-Dec-2024 04:59:26 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40
+[10-Dec-2024 09:52:25 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/xygbfpsg/grazuri.uzuriapps.xyz/loader.php on line 40

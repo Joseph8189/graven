@@ -1,0 +1,229 @@
+
+
+<!-- ═══════════════════════════════════════════════════════════════════════
+     OPEN LOANS MODAL — shown when a customer has outstanding loan balances
+     ═══════════════════════════════════════════════════════════════════════ -->
+<div class="modal fade" id="openLoansModal" tabindex="-1" role="dialog" aria-labelledby="openLoansModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content">
+
+            <div class="modal-header" style="background:#f39c12; color:#fff;">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true" style="color:#fff;">&times;</span>
+                </button>
+                <h4 class="modal-title" id="openLoansModalLabel">
+                    <i class="fa fa-exclamation-triangle"></i>
+                    &nbsp;Open Loans for <span id="modalBorrowerName"></span>
+                </h4>
+            </div>
+
+            <div class="modal-body">
+                <p class="text-muted">
+                    The following loan(s) are still open. Select the ones you want to mark as <strong>Paid</strong>,
+                    then click <em>"Mark Selected as Paid &amp; Continue"</em> to proceed with the new loan application.
+                </p>
+
+                <!-- Loading spinner -->
+                <div id="loansLoadingSpinner" style="text-align:center; padding:30px;">
+                    <i class="fa fa-spinner fa-spin fa-3x text-warning"></i>
+                    <p>Loading open loans&hellip;</p>
+                </div>
+
+                <!-- Error message -->
+                <div id="loansLoadError" class="alert alert-danger" style="display:none;"></div>
+
+                <!-- Loans table -->
+                <div id="loansTableWrapper" style="display:none;">
+                    <table class="table table-bordered table-striped table-hover" id="openLoansTable">
+                        <thead style="background:#f5f5f5;">
+                            <tr>
+                                <th style="width:40px;">
+                                    <input type="checkbox" id="selectAllLoans" title="Select / deselect all">
+                                </th>
+                                <th>Loan Account</th>
+                                <th>Original Amount (KES)</th>
+                                <th>Total Paid (KES)</th>
+                                <th>Outstanding Balance (KES)</th>
+                                <th>Status</th>
+                                <th>Date Created</th>
+                            </tr>
+                        </thead>
+                        <tbody id="openLoansTableBody">
+                            <!-- Populated by JS -->
+                        </tbody>
+                    </table>
+
+                    <div class="alert alert-info" id="noLoansMsg" style="display:none;">
+                        <i class="fa fa-check-circle text-green"></i>
+                        &nbsp;No open loans found for this customer. You may proceed with the new loan application.
+                    </div>
+                </div>
+
+                <!-- Result message after marking paid -->
+                <div id="markPaidResult" style="display:none;"></div>
+            </div>
+
+            <div class="modal-footer">
+                <button type="button" class="btn btn-default" data-dismiss="modal">
+                    <i class="fa fa-times"></i>&nbsp; Cancel
+                </button>
+                <button type="button" class="btn btn-success" id="btnMarkPaidAndContinue" style="display:none;">
+                    <i class="fa fa-check"></i>&nbsp; Mark Selected as Paid &amp; Continue to New Loan
+                </button>
+                <a href="#" class="btn btn-primary" id="btnGoToNewLoan" style="display:none;">
+                    <i class="fa fa-arrow-right"></i>&nbsp; Proceed to New Loan Application
+                </a>
+            </div>
+
+        </div><!-- /.modal-content -->
+    </div><!-- /.modal-dialog -->
+</div><!-- /.modal -->
+
+<script type="text/javascript">
+$(document).ready(function () {
+
+    var currentBorrowerId   = null;
+    var currentBorrowerName = null;
+
+    /* ── Trigger: "View & Manage Open Loans" button ─────────────────────── */
+    $(document).on('click', '#btnViewOpenLoans', function () {
+        currentBorrowerId   = $(this).data('borrower-id');
+        currentBorrowerName = $(this).data('borrower-name');
+
+        // Reset modal state
+        $('#modalBorrowerName').text(currentBorrowerName);
+        $('#loansLoadingSpinner').show();
+        $('#loansLoadError').hide().text('');
+        $('#loansTableWrapper').hide();
+        $('#openLoansTableBody').empty();
+        $('#markPaidResult').hide().html('');
+        $('#btnMarkPaidAndContinue').hide();
+        $('#btnGoToNewLoan').hide();
+        $('#noLoansMsg').hide();
+        $('#selectAllLoans').prop('checked', false);
+
+        $('#openLoansModal').modal('show');
+
+        // Fetch open loans via AJAX
+        $.ajax({
+            url: 'ajax_check_open_loans.php',
+            type: 'GET',
+            data: { borrower_id: currentBorrowerId },
+            dataType: 'json',
+            success: function (response) {
+                $('#loansLoadingSpinner').hide();
+
+                if (response.error) {
+                    $('#loansLoadError').text('Error: ' + response.error).show();
+                    return;
+                }
+
+                $('#loansTableWrapper').show();
+
+                if (response.count === 0) {
+                    $('#noLoansMsg').show();
+                    $('#btnGoToNewLoan').show();
+                    return;
+                }
+
+                // Build table rows
+                var rows = '';
+                $.each(response.loans, function (i, loan) {
+                    var statusLabel = loan.loan_status || 'Active';
+                    rows += '<tr>' +
+                        '<td><input type="checkbox" class="loanCheckbox" value="' + loan.loan_id + '"></td>' +
+                        '<td><strong>' + escHtml(loan.loan_account) + '</strong></td>' +
+                        '<td class="text-right">KES ' + loan.original_amount + '</td>' +
+                        '<td class="text-right">KES ' + loan.total_paid + '</td>' +
+                        '<td class="text-right"><strong style="color:#c0392b;">KES ' + loan.current_balance + '</strong></td>' +
+                        '<td><span class="label label-warning">' + escHtml(statusLabel) + '</span></td>' +
+                        '<td>' + escHtml(loan.date_created || '') + '</td>' +
+                        '</tr>';
+                });
+                $('#openLoansTableBody').html(rows);
+                $('#btnMarkPaidAndContinue').show();
+            },
+            error: function (xhr, status, err) {
+                $('#loansLoadingSpinner').hide();
+                $('#loansLoadError').text('Failed to load loans. Please try again. (' + err + ')').show();
+            }
+        });
+    });
+
+    /* ── Select / deselect all checkboxes ───────────────────────────────── */
+    $('#selectAllLoans').on('change', function () {
+        $('.loanCheckbox').prop('checked', $(this).is(':checked'));
+    });
+
+    /* ── Mark selected loans as paid ────────────────────────────────────── */
+    $('#btnMarkPaidAndContinue').on('click', function () {
+        var selected = [];
+        $('.loanCheckbox:checked').each(function () {
+            selected.push($(this).val());
+        });
+
+        if (selected.length === 0) {
+            alert('Please select at least one loan to mark as paid, or click Cancel to go back.');
+            return;
+        }
+
+        if (!confirm('Are you sure you want to mark ' + selected.length + ' loan(s) as FULLY PAID?\n\nThis will write off any remaining balance and cannot be undone.')) {
+            return;
+        }
+
+        var $btn = $(this);
+        $btn.prop('disabled', true).html('<i class="fa fa-spinner fa-spin"></i>&nbsp; Processing&hellip;');
+
+        $.ajax({
+            url: 'ajax_mark_loan_paid.php',
+            type: 'POST',
+            data: { loan_ids: selected },
+            dataType: 'json',
+            success: function (response) {
+                $btn.prop('disabled', false).html('<i class="fa fa-check"></i>&nbsp; Mark Selected as Paid &amp; Continue to New Loan');
+
+                if (response.success) {
+                    $('#markPaidResult')
+                        .html('<div class="alert alert-success"><i class="fa fa-check-circle"></i>&nbsp; ' +
+                              escHtml(response.message) +
+                              '<br><br><strong>You can now proceed to create a new loan for this customer.</strong></div>')
+                        .show();
+                    $('#loansTableWrapper').hide();
+                    $btn.hide();
+                    $('#btnGoToNewLoan').show();
+                } else {
+                    $('#markPaidResult')
+                        .html('<div class="alert alert-danger"><i class="fa fa-times-circle"></i>&nbsp; ' +
+                              escHtml(response.message) + '</div>')
+                        .show();
+                }
+            },
+            error: function (xhr, status, err) {
+                $btn.prop('disabled', false).html('<i class="fa fa-check"></i>&nbsp; Mark Selected as Paid &amp; Continue to New Loan');
+                $('#markPaidResult')
+                    .html('<div class="alert alert-danger">Request failed: ' + escHtml(err) + '. Please try again.</div>')
+                    .show();
+            }
+        });
+    });
+
+    /* ── "Proceed to New Loan" — reload so the block is gone ────────────── */
+    $('#btnGoToNewLoan').on('click', function (e) {
+        e.preventDefault();
+        $('#openLoansModal').modal('hide');
+        location.reload();
+    });
+
+    /* ── Helper: escape HTML to prevent XSS ─────────────────────────────── */
+    function escHtml(str) {
+        if (!str) return '';
+        return String(str)
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;')
+            .replace(/'/g, '&#039;');
+    }
+
+});
+</script>

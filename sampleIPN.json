@@ -1,0 +1,18 @@
+{
+  "MerchantCode": "6****8",
+  "BusinessShortCode": "6****8",
+  "InvoiceNumber": "INV-278-RID-6754",
+  "PaymentMethod": "SasaPay",
+  "TransID": "CDVISAIHD",
+  "ThirdPartyTransID": "7***2",
+  "FullName": "John kym Doe",
+  "FirstName": "John",
+  "MiddleName": "kym",
+  "LastName": "Doe",
+  "TransactionType": "C2B",
+  "MSISDN": "2547*****5",
+  "OrgAccountBalance": "10.00",
+  "TransAmount": "10.00",
+  "TransTime": "20240703062353",
+  "BillRefNumber": "12345"
+}

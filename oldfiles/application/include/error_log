@@ -1,0 +1,5 @@
+[11-Dec-2024 05:17:47 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/disbursementsuccesful.php on line 17
+[11-Dec-2024 05:17:47 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/disbursementsuccesful.php on line 18
+[11-Dec-2024 05:17:47 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/disbursementsuccesful.php on line 25
+[11-Dec-2024 05:17:47 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/disbursementsuccesful.php on line 26
+[11-Dec-2024 05:17:47 UTC] PHP Warning:  mysqli_real_escape_string() expects parameter 1 to be mysqli, null given in /home/xygbfpsg/grazuri.uzuriapps.xyz/application/include/disbursementsuccesful.php on line 28

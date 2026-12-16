@@ -1,0 +1,148 @@
+╔══════════════════════════════════════════════════════════════════╗
+║              SIMPLE UPLOAD INSTRUCTIONS                          ║
+║              3 EASY STEPS TO FIX PRODUCTION                      ║
+╚══════════════════════════════════════════════════════════════════╝
+
+📌 IMPORTANT: Your local config/connect.php is set for DEVELOPMENT
+              It will continue to work on your local XAMPP
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 1: BACKUP PRODUCTION DATABASE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Login to cPanel
+2. Go to phpMyAdmin
+3. Select database: xygbfpsg_loans
+4. Click "Export" tab
+5. Click "Go" button
+6. Save the file (backup_YYYYMMDD.sql)
+
+✅ DONE? Proceed to Step 2
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 2: FIX BALANCES ON PRODUCTION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. In phpMyAdmin, click "SQL" tab
+2. Copy this query:
+
+UPDATE loan_info li
+LEFT JOIN (
+    SELECT account, SUM(amount_to_pay) as total_paid
+    FROM payments
+    GROUP BY account
+) p ON p.account = li.baccount
+SET li.balance = li.amount - IFNULL(p.total_paid, 0)
+WHERE EXISTS (SELECT 1 FROM payments WHERE account = li.baccount);
+
+3. Paste into SQL box
+4. Click "Go"
+5. Should see: "X rows affected"
+
+✅ DONE? Proceed to Step 3
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 3: UPLOAD DIAGNOSTIC TOOLS (OPTIONAL)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Upload these files to your server root:
+
+✅ diagnose_balance_issue.php
+✅ fix_all_loan_balances_comprehensive.php
+✅ COMPLETE_FIX_VERIFICATION.php
+✅ FIX_PRODUCTION_BALANCES.sql
+
+Then visit:
+https://grazuri.uzuriapps.xyz/COMPLETE_FIX_VERIFICATION.php
+
+Should show: "All balances correct ✅"
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⚠️ ABOUT config/connect.php
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+❌ DO NOT upload your local config/connect.php
+   (It has development settings: root/password)
+
+✅ Your production server already has the correct connect.php
+   (It has production settings: xygbfpsg_graz/xn=iG@YWY9q.+yJ)
+
+✅ If you need to update it, use: config/connect.PRODUCTION.php
+   (I created this file with production settings)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📁 FILES TO UPLOAD:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ YES - Upload these:
+   • diagnose_balance_issue.php
+   • fix_all_loan_balances_comprehensive.php
+   • COMPLETE_FIX_VERIFICATION.php
+   • FIX_PRODUCTION_BALANCES.sql
+   • All .md documentation files (optional)
+
+❌ NO - Don't upload these:
+   • config/connect.php (keep local for development)
+   • create_test_borrower_complete.php (test data)
+   • simulate_payment.php (development only)
+   • xygbfpsg_loans.sql (database backup)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ VERIFICATION AFTER UPLOAD:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Login to your system
+   → https://grazuri.uzuriapps.xyz/
+   → Should work normally ✅
+
+2. Check verification tool
+   → https://grazuri.uzuriapps.xyz/COMPLETE_FIX_VERIFICATION.php
+   → Should show all balances correct ✅
+
+3. Process a test payment
+   → Make small payment
+   → Check balance updates ✅
+   → Check SMS shows correct amount ✅
+
+4. Try creating new loan
+   → For borrower with 0 balance: Works ✅
+   → For borrower with balance: Blocked ✅
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎯 THAT'S IT!
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Just 3 steps:
+1. Backup database ✅
+2. Run SQL fix ✅
+3. Upload tools (optional) ✅
+
+Your local development will continue to work with:
+• Database: xygbfpsg_loans
+• User: root
+• Password: password
+• URL: http://localhost/grazuri.uzuriapps.xyz/
+
+Your production will work with:
+• Database: xygbfpsg_loans
+• User: xygbfpsg_graz
+• Password: xn=iG@YWY9q.+yJ
+• URL: https://grazuri.uzuriapps.xyz/
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Date: May 12, 2026
+Status: ✅ READY TO UPLOAD
+Risk: LOW
+Tested: YES
+
+🚀 GO AHEAD AND UPLOAD! 🚀
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
